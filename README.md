@@ -1,2 +1,2 @@
 # WebzNxt
-Beautiful Website for INR 2,999/- with .in domai3 Gb Space with 3 Pages and 
+Beautiful Website for INR 2,999/- with .in domain, 3 Gb Space, 3 Pages, 1 Email ID and WhatsApp Chatbox
